@@ -7,9 +7,7 @@ Syllabus:
 
 3. React Fragments
 
-4. Synthetic events
-
-5. React component life cycle methods.
+4. React component lifecycle methods.
    * componentWillMount()
    * render()
    * componentDidMount()
@@ -21,9 +19,9 @@ Syllabus:
    * componentDidUpdate()
    * componentWillUnmount()
 
-6. Routing V4
+5. Routing V4
 
-7. Fetch api
+6. Fetch api
 
 
 Exercises:
