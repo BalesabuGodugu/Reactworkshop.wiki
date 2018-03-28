@@ -28,19 +28,18 @@ Syllabus:
 
 Exercises:
 
-1. create a component and render as 'welcome to react.js'
+1. Design following screen- use dynamic json data, display lists and keys.
 
-2. create multiple components and include all components in a single component.
+   image source:![](https://thumbs.dreamstime.com/z/business-infographics-origami-style-vector-illustration-list-items-infographic-design-template-marketing-icons-70126697.jpg) 
+2. Display weather report of a city?
+   use any open source api and react component life cycle methods.
 
-3. create a stateful and stateless components and render stateless component in stateful component
+3. Crete a portfolio page with multiple views --> use react routing 
 
-4. exchange data as a prop from one component to another component--string,array
+![](http://hypernorm.com/wp-content/uploads/2015/12/template_preview.png)
+ 
 
-5. create state variables and update data--learn event binding.
 
-6. display data as list items and apply css for hover behaviour -- learn applying css for components.
-
-7. explore styled components, inline style and external style for components.
 
 
 
