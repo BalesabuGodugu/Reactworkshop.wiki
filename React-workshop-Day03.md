@@ -7,14 +7,14 @@ Syllabus
 
 4. Synthetic Events
 
-  React component lifecycle methods.(continuation to yesterday' session)
+5. React component lifecycle methods.(continuation to yesterday' session)
    ![](https://cdn-images-1.medium.com/max/2000/1*sn-ftowp0_VVRbeUAFECMA.png)
 
-5. Context API
+6. Context API
 
-6. Design patterns
+7. Design patterns
 
-7. Resources
+8. Resources
 
 
 Exercises:
