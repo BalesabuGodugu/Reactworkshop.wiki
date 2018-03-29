@@ -17,7 +17,7 @@ Syllabus
 
 7. Resources
 
-   i) https://reactjs.org/
-   ii) https://egghead.io/courses/the-beginner-s-guide-to-reactjs
-   iii) https://reactforbeginners.com/
+   * https://reactjs.org/
+   * https://egghead.io/courses/the-beginner-s-guide-to-reactjs
+   * https://reactforbeginners.com/
    
