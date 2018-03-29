@@ -15,9 +15,6 @@ Syllabus
 
 6. Context API
 
-7. Design patterns
-
-8. Resources
+7. Resources
 
 
-Exercises:
