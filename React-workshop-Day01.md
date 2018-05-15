@@ -40,4 +40,7 @@ Exercises:
 7. explore styled components, inline style and external style for components.
 
 
+Additional resources for VS code:
 
+1. https://www.shopify.com.sg/partners/blog/best-visual-studio-code-extensions-2017
+2. https://www.hongkiat.com/blog/visual-studio-code-extensions/
