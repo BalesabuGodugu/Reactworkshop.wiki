@@ -1,4 +1,4 @@
-# React workshop-Day01
+# React -Day01
 
 Syllabus:
 
