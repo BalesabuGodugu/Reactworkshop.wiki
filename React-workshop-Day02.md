@@ -19,6 +19,8 @@ Syllabus:
    * componentDidUpdate()
    * componentWillUnmount()
 
+![](https://cdn-images-1.medium.com/max/1000/1*sn-ftowp0_VVRbeUAFECMA.png)
+![](https://cdn-images-1.medium.com/max/1600/0*OoDfQ7pzAqg6yETH.)
 5. Routing V4
 
 6. Fetch api
