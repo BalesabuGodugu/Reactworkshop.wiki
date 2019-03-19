@@ -1,4 +1,4 @@
-# React -Day01
+# React Sessions -Day01
 
 Syllabus:
 
@@ -19,9 +19,11 @@ Syllabus:
 
 6. Stateless component
 
-7. Update State.
+7. Event binding
 
-8. Styles for component
+8. State update
+
+9.  Fetch API & Axios module
 
 Exercises:
 
